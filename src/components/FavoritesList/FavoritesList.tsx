@@ -4,6 +4,6 @@ const FavoritesList: React.FC = () => {
   return (
     <Products type='Favorites' />
   );
-};
+}; 
 
 export default FavoritesList;
